@@ -33,7 +33,7 @@ Execute the program using runserver command.
             <h2><img src="/static/logo.png" width="780" height="100" align="center"></h2
         </center>
         <center>
-            <h3>Timetable:Revathi K</h3>
+            <h3>Timetable:Sweta R</h3>
         </center>
         <table  cellpadding="9" cellspacing="9" border="8" bgcolor="white" align="center">
             <tr bgcolor="lime">
